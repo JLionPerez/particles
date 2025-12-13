@@ -1,0 +1,15 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    height: 100vh;
+    width: 100vh;
+}
+
+.particle {
+    width: 100px;
+    height: 100px;
+    border: solid
+}
